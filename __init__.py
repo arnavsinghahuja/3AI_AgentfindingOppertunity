@@ -1,0 +1,2 @@
+from tools.youtube_tool import fetch_top_trending_videos
+from tools.news_tool import fetch_trending_india_news
