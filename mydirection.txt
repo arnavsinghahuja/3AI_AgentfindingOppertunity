@@ -1,0 +1,17 @@
+multi_agent_project/
+│
+├── arenv/                     # Your active Python virtual environment (Do not touch)
+│
+├── tools/                     # FOLDER: Keeps your API logic separate
+│   ├── __init__.py            # Makes the tools folder importable
+│   ├── youtube_tool.py        # Python function for YouTube API (Agent 1)
+│   └── news_tool.py           # Python function for News API (Agent 2)
+│
+├── .env                       # FILE: Stores your hidden API Keys safely 
+├── requirements.txt           # FILE: List of your installed packages
+│
+├── main.py                    # FILE: Houses your LLM configurations & Crew setup
+├── agents.py                  # FILE: Defines Agent 1, Agent 2, and Agent 3
+├── tasks.py                   # FILE: Defines the exact task handouts for your agents
+└── app.py                     # FILE: Your Streamlit frontend user interface
+fetch_top_trending_videos
